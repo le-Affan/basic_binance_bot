@@ -1,4 +1,4 @@
-# 🚀 Simplified Crypto Trading Bot
+# Crypto Trading Bot
 
 A beginner-friendly crypto trading bot for educational purposes that supports both Binance Spot Testnet trading and mock Futures trading. Built with Python for learning algorithmic trading concepts.
 

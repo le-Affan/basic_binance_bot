@@ -2,8 +2,8 @@
 .env
 
 # Log files
-bot.log
-*.log
+# bot.log (temporarily allowed for submission)
+# *.log
 
 # Python cache and compiled files
 __pycache__/
